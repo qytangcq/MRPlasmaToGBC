@@ -1,0 +1,8 @@
+Exposure	Outcome	bxy	se	p	nsnp	multi_snp_based_heidi_outlier
+
+CR2_P20023_OID20393_v1_Cardiometabolic	GBCukb	-0.14967	0.147448	0.310073	89	0.794645
+CR2_P20023_OID20393_v1_Cardiometabolic	GBCmeta	-0.922759	0.234569	8.35954e-05	34	0.303141
+
+NCAM1_P13591_OID20354_v1_Cardiometabolic	GBCukb	0.027261	0.141445	0.847169	81	0.0139924
+NCAM1_P13591_OID20354_v1_Cardiometabolic	GBCmeta	0.793001	0.168092	2.38583e-06	20	0.105122
+

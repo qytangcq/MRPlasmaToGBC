@@ -1,0 +1,6 @@
+"","id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"1","gmCPrg","Zg8Q4L","GBC.meta","CR2_P20023_OID20393_v1_Cardiometabolic","MR Egger",4,5.30071293331295,5.17556965628406,0.413454899173051
+"2","gmCPrg","Zg8Q4L","GBC.meta","CR2_P20023_OID20393_v1_Cardiometabolic","Weighted median",4,-1.34542924850509,0.815768355241576,0.0990905823675008
+"3","gmCPrg","Zg8Q4L","GBC.meta","CR2_P20023_OID20393_v1_Cardiometabolic","Inverse variance weighted",4,-1.35556882658455,0.657395649536022,0.0392049848220841
+"4","gmCPrg","Zg8Q4L","GBC.meta","CR2_P20023_OID20393_v1_Cardiometabolic","Simple mode",4,-1.46834352744703,1.02610248954302,0.247817431115133
+"5","gmCPrg","Zg8Q4L","GBC.meta","CR2_P20023_OID20393_v1_Cardiometabolic","Weighted mode",4,-1.41679921077972,0.787983456274745,0.17001907314437

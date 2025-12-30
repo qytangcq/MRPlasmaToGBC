@@ -1,0 +1,12 @@
+"","id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"1","vBTQkY","g9d8wp","GBC.ukb","15570_99_CR2_Complement_receptor_type_2","MR Egger",25,-1.02556097735357,0.557761859650077,0.0789064390717903
+"2","vBTQkY","g9d8wp","GBC.ukb","15570_99_CR2_Complement_receptor_type_2","Weighted median",25,-0.822537592150068,0.357633287594449,0.0214512252297232
+"3","vBTQkY","g9d8wp","GBC.ukb","15570_99_CR2_Complement_receptor_type_2","Inverse variance weighted",25,-0.304481107008446,0.254453089758469,0.231458608173289
+"4","vBTQkY","g9d8wp","GBC.ukb","15570_99_CR2_Complement_receptor_type_2","Simple mode",25,1.03347846089986,0.775658619117592,0.195246312391764
+"5","vBTQkY","g9d8wp","GBC.ukb","15570_99_CR2_Complement_receptor_type_2","Weighted mode",25,-0.901860938541994,0.452940265879303,0.0579682588725233
+"","id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"1","84V6ED","0tpUMS","GBC.ukb","CR2_P20023_OID20393_v1_Cardiometabolic","MR Egger",38,-0.772333810075113,0.464230065683983,0.104857501081356
+"2","84V6ED","0tpUMS","GBC.ukb","CR2_P20023_OID20393_v1_Cardiometabolic","Weighted median",38,-0.665222755365942,0.341290880870539,0.0512790410095654
+"3","84V6ED","0tpUMS","GBC.ukb","CR2_P20023_OID20393_v1_Cardiometabolic","Inverse variance weighted",38,-0.30196517505392,0.2191844849413,0.168303385941782
+"4","84V6ED","0tpUMS","GBC.ukb","CR2_P20023_OID20393_v1_Cardiometabolic","Simple mode",38,-0.640252370786524,0.610922645985855,0.301432417211174
+"5","84V6ED","0tpUMS","GBC.ukb","CR2_P20023_OID20393_v1_Cardiometabolic","Weighted mode",38,-0.693532545638599,0.397509124771927,0.0893401920699475
